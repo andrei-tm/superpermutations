@@ -19,4 +19,4 @@ n8-up-02	8	upper	below 46,173	Palindromic score-198 kernels plus chain search	30
 n8-up-03	8	upper	below 46,173	Dense-kernel model of the records (720-arc kernel + additions + joins); ring packing and port model			negative	length = 46,085 + additions + joins; no packing beats the record, but many new 46,173 ties	2026	Andrei	
 n8-up-04	8	upper	below 46,173	Crossover of 641 words of length 46,173	641 words		negative	all share one 16-trail partition; the best mix is again 46,173	2026	Andrei	
 n8-up-05	8	upper	below 46,173	Exact symmetric search (one SAT variable per orbit)		family: D4 and two order-8 groups, extras <= 72	negative	proved empty for those groups	2026	Andrei	other groups
-n8-up-06	8	upper	below 46,173	Pantone repeat-free 46,173 seen as an extended kernel (score 192) plus 56 forced additions; relaxed joins			negative	joins relax to 17 at best; all ring variants UNSAT	2026	Andrei
+n8-up-06	8	upper	below 46,173	Pantone repeat-free 46,173 seen as an extended kernel (score 192) plus 56 forced additions; relaxed joins			negative	joins relax to 17 at best; all ring variants UNSAT	2026	Andrei	
